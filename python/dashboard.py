@@ -17,7 +17,9 @@ import streamlit as st
 st.set_page_config(page_title="HFT Backtesting Engine", layout="wide")
 
 ROOT_DIR = Path(__file__).resolve().parent.parent
-DEFAULT_EXE = ROOT_DIR / "build" / "backtester.exe"
+_exe_unix = ROOT_DIR / "build" / "backtester"
+_exe_win = ROOT_DIR / "build" / "backtester.exe"
+DEFAULT_EXE = _exe_unix if _exe_unix.exists() else _exe_win
 DATA_DIR = ROOT_DIR / "data"
 
 STRATEGIES = ["ma_crossover", "mean_reversion", "momentum", "buy_and_hold"]
