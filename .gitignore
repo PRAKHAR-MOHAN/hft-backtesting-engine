@@ -1,0 +1,24 @@
+# Build artifacts & binaries
+build/
+cmake-build-*/
+*.exe
+*.obj
+*.o
+*.a
+*.lib
+*.pdb
+
+# Generated backtest outputs & charts
+output/
+
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# IDE / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
